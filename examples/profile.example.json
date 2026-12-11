@@ -1,0 +1,25 @@
+{
+  "jiraBaseUrl": "https://example.atlassian.net",
+  "jiraProjectKey": "EX",
+  "zephyrBaseUrl": "https://prod-api.zephyr4jiracloud.com/v2",
+  "zephyrProjectKey": "EX",
+  "applications": [
+    {
+      "id": "web",
+      "components": ["Example Web"],
+      "labels": ["example-web"],
+      "preconditions": ["Use an authorized test account in the approved test environment."]
+    },
+    {
+      "id": "mobile",
+      "components": ["Example Mobile"],
+      "labels": ["example-mobile"],
+      "preconditions": ["Use an approved test build and a supported test device."]
+    }
+  ],
+  "requiredCategories": ["Functional", "Negative", "Boundary", "Accessibility", "Regression"],
+  "optionalCategories": ["Mobile", "UI"],
+  "modules": [
+    { "id": "sample", "notesFile": "APP-NOTES.md" }
+  ]
+}

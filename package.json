@@ -1,0 +1,24 @@
+{
+  "name": "testcase-automation-agent",
+  "version": "0.1.0",
+  "description": "Copilot-assisted QA workflow that publishes validated Jira test cases to Zephyr and automation candidates",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test tests\\application-pipeline.test.js tests\\sync-story.test.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "run": "tsx src/index.ts run",
+    "sync-story": "tsx src/index.ts sync-story",
+    "story-context": "tsx src/index.ts story-context",
+    "zephyr-diagnose": "tsx src/index.ts zephyr-diagnose"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

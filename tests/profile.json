@@ -1,0 +1,26 @@
+{
+  "jiraBaseUrl": "http://127.0.0.1:1",
+  "jiraProjectKey": "EX",
+  "zephyrBaseUrl": "http://127.0.0.1:1",
+  "zephyrProjectKey": "EX",
+  "applications": [
+    {
+      "id": "web",
+      "components": ["WEB"],
+      "labels": ["web"],
+      "preconditions": ["Web access is available."]
+    },
+    {
+      "id": "mobile",
+      "components": ["MOBILE"],
+      "labels": ["mobile"],
+      "preconditions": ["Mobile access is available."]
+    }
+  ],
+  "requiredCategories": ["Functional", "Negative", "Boundary", "Accessibility", "Regression"],
+  "optionalCategories": ["Mobile"],
+  "modules": [
+    { "id": "search", "notesFile": "search-notes.md" },
+    { "id": "checkout", "notesFile": "checkout-notes.md" }
+  ]
+}
